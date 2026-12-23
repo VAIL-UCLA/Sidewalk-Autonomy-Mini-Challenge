@@ -1,4 +1,4 @@
-# Sidewalk Autonomy Mini-challenge
+# Sidewalk Autonomy Mini-Challenge
 
 CS 163, 2026 Fall. [Results and example runs](https://vail.cs.ucla.edu/Sidewalk-Autonomy-Mini-Challenge/2026/)
 
