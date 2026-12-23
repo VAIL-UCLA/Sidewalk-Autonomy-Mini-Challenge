@@ -1,8 +1,6 @@
 # Sidewalk Autonomy Mini-Challenge
 
-CS 163, 2026 Fall. [Results and example runs](https://vail.cs.ucla.edu/Sidewalk-Autonomy-Mini-Challenge/2026/)
-
-The mini project is due **December 11th**.
+[2026 Fall Highlights](https://vail.cs.ucla.edu/Sidewalk-Autonomy-Mini-Challenge/2026/)
 
 There are two tracks: [3D Gaussian Splatting](gs-mini-project/) and [Sidewalk Navigation Model](nav-project/). Each is a complete mini project with its own instructions, code and data. You are encouraged to come up with your own ideas, and coding agents are allowed (work individually).
 
