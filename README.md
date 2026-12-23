@@ -1,4 +1,6 @@
-# CS163-Projects-2026Fall
+# Sidewalk Autonomy Mini-challenge
+
+CS 163, 2026 Fall. [Results and example runs](https://vail.cs.ucla.edu/Sidewalk-Autonomy-Mini-Challenge/2026/)
 
 The mini project is due **December 11th**.
 
